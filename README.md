@@ -217,3 +217,4 @@ Feel free to contribute, and add your name to the credits, please use the develo
 | mathisto      | [contributions](credits/mathisto.md)      |        |
 строка от branch2 - изменение A
 строка от branch2 - изменение B
+Строка от branch2 - изменение C
