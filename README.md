@@ -215,6 +215,12 @@ Feel free to contribute, and add your name to the credits, please use the develo
 | Gardockt      | [contributions](credits/gardockt.md)      |        |
 | qoheniac      | [contributions](credits/qoheniac.md)      |        |
 | mathisto      | [contributions](credits/mathisto.md)      |        |
+<<<<<<< HEAD
 строка от branch2 - изменение A
 строка от branch2 - изменение B
 Строка от branch2 - изменение C
+=======
+строка от branch1 -  изменение 1
+строка от branch1 - изменение 2
+строка от branch1 - изменение 3
+>>>>>>> branch1
